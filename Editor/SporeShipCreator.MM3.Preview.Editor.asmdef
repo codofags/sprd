@@ -1,0 +1,20 @@
+{
+  "name": "SporeShipCreator.MM3.Preview.Editor",
+  "rootNamespace": "SporeShipCreator.EditorTools",
+  "references": [
+    "SporeShipCreator.Core.Geometry",
+    "SporeShipCreator.Runtime",
+    "Ship.Model"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

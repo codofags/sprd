@@ -1,0 +1,23 @@
+{
+  "name": "SporeShipCreator.MM1.Runtime.Tests",
+  "rootNamespace": "SporeShipCreator.Tests",
+  "references": [
+    "SporeShipCreator.Core.Geometry",
+    "SporeShipCreator.Runtime",
+    "Ship.Model"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
